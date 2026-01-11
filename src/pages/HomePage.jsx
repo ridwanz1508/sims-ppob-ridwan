@@ -139,7 +139,6 @@ const HomePage = () => {
                   </button>
                 </div>
                 <button
-                  onClick={() => navigate('/profile')}
                   className="text-xs opacity-90 hover:opacity-100 transition font-medium inline-flex items-center gap-1 mt-6"
                 >
                   Lihat Saldo

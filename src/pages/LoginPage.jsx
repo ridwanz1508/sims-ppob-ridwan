@@ -6,6 +6,7 @@ import { loginUser, getProfile } from '../redux/slices/authSlice';
 import { validateEmail, validateRequired } from '../utils/validation';
 import illustrationLogin from '../assets/Website Assets/Illustrasi Login.png';
 import { APP_NAME } from '../utils/constants';
+import Logo from '../assets/Website Assets/Logo.png';
 
 
 const LoginPage = () => {
@@ -77,8 +78,12 @@ const LoginPage = () => {
           {/* Header */}
           <div className="mb-8">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-sm">S</span>
+              <div className="flex items-center justify-center">
+                <img 
+                  src={Logo} 
+                  alt="Logo" 
+                  className="h-8 w-10 md:h-10"
+                />
               </div>
               <h1 className="text-2xl font-bold text-gray-900">{APP_NAME}</h1>
             </div>
